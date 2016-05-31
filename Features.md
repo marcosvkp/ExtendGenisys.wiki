@@ -13,3 +13,9 @@
 - **itPlayer()**
 - **getMsg($message)**
 - **setMsg($message)**
+
+#### PlayerGameModeChange
+- **createGamemode()**
+
+#### PlayerDropItemEvent
+- **dropItem()**
