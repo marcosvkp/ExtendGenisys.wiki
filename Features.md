@@ -5,5 +5,11 @@
 - Player(ban,fly, other systems in future)
 
 ### Functions
+#### PluginEvent
 - **givePlayer()**
 - **isGetPlayer()**
+
+#### PlayerCommandPreprocess
+- **itPlayer()**
+- **getMsg($message)**
+- **setMsg($message)**
